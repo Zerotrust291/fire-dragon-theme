@@ -1,0 +1,15 @@
+{
+  "theme": "FIRE DRAGON - ALEX J",
+  "description": "Dark volcanic theme with blood-red and golden-fire accents.",
+  "colors": {
+    "background_primary": "#100403",
+    "background_secondary": "#180705",
+    "background_tertiary": "#0A0202",
+    "blood_red": "#DC143C",
+    "deep_red": "#8B0000",
+    "gold": "#FFB000",
+    "fire_orange": "#FF6500",
+    "text": "#FFE5D0",
+    "muted_text": "#C1A878"
+  }
+}
