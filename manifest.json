@@ -2,12 +2,15 @@
   "format": 1,
   "id": "com.alexj.fire-dragon-theme",
   "name": "FIRE DRAGON - ALEX J",
+  "description": "Dark volcanic theme with blood-red and golden-fire accents.",
   "author": "ALEX J (https://github.com/Zerotrust291)",
-  "description": "Dark volcanic color theme with blood-red and golden-fire accents.",
   "version": "0.1.0",
   "dependencies": {
     "revenge.api": {
       "version": ">=1"
+    },
+    "discord": {
+      "version": "*"
     },
     "revenge.api.themes": {
       "version": "*"
