@@ -1,0 +1,10 @@
+{
+  "name": "Akame's killer! / Akame 5",
+  "author": "TereruNaYo",
+  "version": "auto updates",
+  "description": "Theme was created in generator https://vsthemes.org/generator/",
+  "source": "https://vsthemes.org/en/skins/discord/35976-ubijca-akame-akame-5.html",
+  "authorLink": "https://vsthemes.org/user/TereruNaYo/",
+  "authorId": "65141",
+  "css": "@import url(https://vsthemes.org/uploads/generator/client/BasicBackground.css);\n:root {\n    --transparencycolor: 0,0,0;\n    --transparencyalpha: 0.05;\n    --messagetransparency: 0.35;\n    --guildchanneltransparency: 0.2;\n    --memberlistransparency: 0.2;\n    --accentcolor: 215,141,238;\n    --background: url(\"https://vsthemes.org/uploads/posts/2021-07/1626710774_598858.webp\");\n    --backdrop: rgba(0,0,0,0.2);\n    --backgroundblur: 0px;\n    --popoutblur: 0px;\n    --backdropblur: 0px;\n    --version1_0_5:none;\n    --backgroundsize: cover;\n    --popoutsize: cover;\n    --backdropsize: cover;\n}"
+}
